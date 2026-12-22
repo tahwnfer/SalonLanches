@@ -1,8 +1,17 @@
 import Image from "next/image";
+import { cacheLife } from "next/cache";
 import { CONTACT } from "@/src/data/contact";
 import SocialLinks from "@/src/component/contact/socialLikes";
 
-export default function Footer() {
+async function getCurrentYear() {
+  "use cache";
+  cacheLife("max");
+  return new Date().getFullYear();
+}
+
+export default async function Footer() {
+  const currentYear = await getCurrentYear();
+
   return (
     <footer className="relative border-t w-full md:h-40 border-blue-500/30 bg-[#050b1a] px-5 py-5 sm:px-8 md:py-8 md:flex md:justify-center items-center">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-blue-400/60 to-transparent " />
@@ -32,7 +41,7 @@ export default function Footer() {
       <div className="mt-8 text-center text-xs text-blue-100/40 -translate-y-2
         md:translate-y-6 md:translate-x-20 ">
       <p className="">
-        © {new Date().getFullYear()} {CONTACT.brandName}. Todos os direitos reservados.
+        © {currentYear} {CONTACT.brandName}. Todos os direitos reservados.
          </p>
       <p className="">
         Programador | @ketlenwx@gmail.com
