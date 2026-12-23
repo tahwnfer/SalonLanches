@@ -96,14 +96,6 @@ Depois, acesse `http://localhost:3000`.
 
 ---
 
-## ✅ Antes de publicar
-
-- [ ✅] **Definir o número correto do WhatsApp.** O código já teve três valores diferentes (incluindo um provisório). Deixe um só, em um arquivo de constantes.
-- [ ] Conferir os links das redes sociais.
-- [ ] Conferir nomes e preços com a lanchonete.
-- [ ] Conferir se todas as imagens dos produtos aparecem.
-- [ ] Testar o botão de pedido no celular e no computador.
-
 ---
 
 ## 🔮 Possíveis melhorias futuras

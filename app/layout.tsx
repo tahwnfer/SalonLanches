@@ -5,6 +5,9 @@ import Header from "@/src/component/header/header";
 export const metadata: Metadata = {
   title: "Shalon Lanches",
   description: "Tradição e sabor em cada lanche!",
+  icons: {
+    icon: "/logoShalon.jpeg",
+  },
 };
 
 export default function RootLayout({
@@ -20,4 +23,6 @@ export default function RootLayout({
       </body>
     </html>
   );
+
+  
 }
