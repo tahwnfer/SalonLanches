@@ -35,7 +35,7 @@ export default function FeaturedMenu() {
     <div className="w-full">
       <section
         id="cardapio"
-        className="relative h-screen md:min-h-[34rem] w-full bg-[#050d24] px-4 py-12 sm:py-14 md:min-h-[35rem] md:py-16"
+        className="relative min-h-screen md:min-h-[34rem] w-full bg-[#050d24] px-4 py-12 sm:py-14 md:min-h-[35rem] md:py-16"
       >
         <div className="mx-auto w-full max-w-6xl  translate-y-40 md:translate-y-26 md:translate-x-33 ">
           <header className="mb-6 flex flex-col items-center justify-between gap-5 text-center sm:mb-8 sm:flex-row sm:items-end sm:text-left">
