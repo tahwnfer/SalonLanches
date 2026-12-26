@@ -28,7 +28,7 @@ const VARIANTS = {
 
   solid: `${pill} bg-blue-900 shadow-lg shadow-blue-700/40 hover:bg-blue-700  `,
 
-  more: "group flex shrink-0 h-12 w-42 text-center justify-center items-center gap-2 rounded-full border border-yellow-400/60 px-4 py-2 text-sm font-bold text-yellow-400 transition hover:bg-yellow-400 hover:text-black translate-y-4 md:-translate-y-6",
+  more: "group flex shrink-0 h-12 w-42 text-center justify-center items-center gap-2 rounded-full border border-yellow-400/60 px-4 py-2 text-sm font-bold text-yellow-400 transition hover:bg-yellow-400 hover:text-black translate-y-7 md:-translate-y-6",
 
   cart: "rounded-lg p-2 transition",
 

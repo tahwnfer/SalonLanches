@@ -35,15 +35,15 @@ export default function FeaturedMenu() {
     <div className="w-full">
       <section
         id="cardapio"
-        className="relative min-h-screen md:min-h-[34rem] w-full bg-[#050d24] px-4 py-12 sm:py-14 md:min-h-[35rem] md:py-16"
+        className="relative min-h-[34rem] w-full bg-[#050d24] px-4 py-12 sm:py-14 md:min-h-[35rem] md:py-16"
       >
-        <div className="mx-auto w-full max-w-6xl  translate-y-40 md:translate-y-26 md:translate-x-33 ">
+        <div className="mx-auto w-full max-w-6xl  md:translate-y-26 md:translate-x-33 ">
           <header className="mb-6 flex flex-col items-center justify-between gap-5 text-center sm:mb-8 sm:flex-row sm:items-end sm:text-left">
             <div className="flex flex-col items-center sm:items-start">
-              <Badge className="flex h-6 w-40 flex-col rounded-full px-3 py-6 font-bold text-white -translate-y-4 md:text-xs md:-translate-y-10 ">
+              <Badge className="flex h-6 w-40 flex-col rounded-full px-3 py-6 font-bold text-white translate-y-5 md:text-xs md:-translate-y-10 ">
               {badge}
               </Badge>
-              <h2 className="mt-3 text-xl font-bold text-white  md:text-4xl md:-translate-y-5">
+              <h2 className="mt-3 text-xl font-bold text-white translate-y-6  md:text-4xl md:-translate-y-5">
                 {title}{"  "}
                 <span className="font-serif italic text-yellow-400">{highlight}</span>
               </h2>
