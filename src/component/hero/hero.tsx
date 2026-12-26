@@ -8,7 +8,7 @@ export default function Hero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center  gap-8 px-5 py-10 sm:px-8 md:min-h-[calc(100svh-5rem)] md:grid-cols-2 md:gap-10 md:py-12"
+      className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center  gap-8 px-5 py-10 sm:px-8 md:min-h-screen md:grid-cols-2 md:gap-10 md:py-12"
     >
       <div className="flex flex-col items-center translate-y-4 md:translate-x-20">
         <Badge className="inline-flex rounded-md w-32 h-6 px-3 py-4 text-center text-[11px] translate-x-2 font-semibold tracking-widest">
@@ -33,7 +33,7 @@ export default function Hero() {
         </p>
 
         <div className="mt-8 flex w-[250px] flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap 
-        translate-y-6 md:translate-x-86 md:translate-y-1">
+        translate-y-6 lg:translate-x-80 md:translate-y-6">
           <Button
             href="/#sobre"
             variant="outline"
@@ -52,7 +52,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="flex w-full justify-center md:translate-x-20">
+      <div className="flex w-full justify-center md:translate-x-20 lg:translate-x-30">
         <div className="relative aspect-square w-full max-w-[31rem]">
           <div className="absolute inset-[8%] rounded-full border-2 border-yellow-400/70 shadow-[inset_0_0_28px_rgba(0,0,0,0.8),0_0_24px_rgba(234,179,8,0.3)]" />
           <Image

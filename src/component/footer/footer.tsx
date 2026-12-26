@@ -14,7 +14,7 @@ export default async function Footer() {
 
   return (
     <footer className="relative border-t w-full md:h-40 border-blue-500/30 bg-[#050b1a] px-5 py-5 sm:px-8 md:py-8 md:flex md:justify-center items-center">
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-blue-400/60 to-transparent " />
+      <div className="pointer-events-none  bg-gradient-to-r from-transparent via-blue-400/60 to-transparent " />
 
       <div className="mx-auto flex justify-center max-w-6xl items-center gap-8 text-center  md:text-left">
         <div className="flex flex-col items-center gap-3 md:flex-row md:gap-4 translate-y-6 translate-x-6

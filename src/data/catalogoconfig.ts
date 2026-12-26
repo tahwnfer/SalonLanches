@@ -10,7 +10,7 @@ export const catalogConfig = {
 
   catalog: {
     title: "Nosso Cardápio",
-    subtitle: "Qualidade, sabor e muito mais para você!",
+    subtitle: "Qualidade e muito sabor !",
   },
 
   sections: {

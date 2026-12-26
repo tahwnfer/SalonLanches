@@ -23,7 +23,7 @@ export default function FullCatalog({ onClose }: FullCatalogProps) {
   const items = products.filter((p) => p.category === activeTab);
 
   return (
-    <div id="FullCatalog" className="fixed inset-0 z-50 overflow-y-auto bg-[#0a1a3a]/90">
+    <div id="FullCatalog" className="fixed inset-0 z-50 overflow-y-auto bg-[#0a1a3a]">
       <div className="mx-auto w-full md:translate-x-30 translate-y-20 max-w-6xl px-3 pb-24 pt-8 sm:px-4">
         <button
           onClick={onClose}
@@ -63,7 +63,7 @@ export default function FullCatalog({ onClose }: FullCatalogProps) {
           <p className="text-gray-300 md:-translate-y-3">{section.description}</p>
         </div>
 
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
+        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4 mx-auto pb-24">
           {items.map((product) => (
             <li key={product.id} className="flex min-w-0 [&>article]:h-full [&>article]:w-full">
               <ProductCard product={product} variant="catalog" />

@@ -318,7 +318,7 @@ export const products: Product[] = [
     name: "Suco de Acerola 500ml",
     description: "500ml",
     price: 8,
-    image: "/products/sucoABM.png",
+    image: "/products/sucoA.png",
     category: "bebidas",
   },
   {
@@ -326,7 +326,7 @@ export const products: Product[] = [
     name: "Suco de Acerola 1L",
     description: "1 litro",
     price: 16,
-    image: "/products/sucoABM.png",
+    image: "/products/sucoA.png",
     category: "bebidas",
   },
   {
@@ -334,7 +334,7 @@ export const products: Product[] = [
     name: "Suco de Abacaxi 500ml",
     description: "500ml",
     price: 8,
-    image: "/products/sucoABM.png",
+    image: "/products/sucoA.png",
     category: "bebidas",
   },
   {
@@ -342,7 +342,7 @@ export const products: Product[] = [
     name: "Suco de Abacaxi 1L",
     description: "1 litro",
     price: 16,
-    image: "/products/sucoABM.png",
+    image: "/products/sucoB.png",
     category: "bebidas",
   },
   {
@@ -350,7 +350,7 @@ export const products: Product[] = [
     name: "Suco de Abacaxi com Hortelã 500ml",
     description: "500ml",
     price: 8,
-    image: "/products/sucoABM.png",
+    image: "/products/sucoB.png",
     category: "bebidas",
   },
   {
@@ -358,7 +358,7 @@ export const products: Product[] = [
     name: "Suco de Abacaxi com Hortelã 1L",
     description: "1 litro",
     price: 16,
-    image: "/products/sucoABM.png",
+    image: "/products/sucoB.png",
     category: "bebidas",
   },
   {
@@ -366,7 +366,7 @@ export const products: Product[] = [
     name: "Suco de Maracujá 500ml",
     description: "500ml",
     price: 8,
-    image: "/products/sucoABM.png",
+    image: "/products/sucom.png",
     category: "bebidas",
   },
   {
@@ -374,7 +374,7 @@ export const products: Product[] = [
     name: "Suco de Maracujá 1L",
     description: "1 litro",
     price: 16,
-    image: "/products/sucoABM.png",
+    image: "/products/sucom.png",
     category: "bebidas",
   },
 

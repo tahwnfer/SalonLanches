@@ -32,14 +32,15 @@ export default function FeaturedMenu() {
   const { badge, title, highlight, buttonText } = catalogConfig.home;
 
   return (
-    <section id="cardapio" className="bg-[#050d24] px-4 py-5 translate-y-9 md:translate-y-8 md:py-16">
+    <section id="cardapio" className="bg-[#050d24] px-4 py-5 translate-y-9 md:translate-y-8 md:py-16 
+    h-auto w-full">
       <div className="mx-auto w-full h-screen max-w-6xl  md:translate-y-30 md:translate-x-35 lg:translate-y-42">
         <header className="mb-5 flex items-end justify-between gap-2 md:mb-8">
           <div className="whitespace-pre translate-y-40 md:-translate-y-16">
-            <Badge className="flex flex-col rounded-full h-6 w-40 px-3 py-6 translate-x-35 -translate-y-10 md:translate-x-40 md:translate-y-1 font-bold text-white md:text-xs">
+            <Badge className="flex flex-col rounded-full h-6 w-40 px-3 py-6 translate-x-40 -translate-y-10 md:translate-x-40 md:translate-y-1 font-bold text-white md:text-xs">
               {badge}
             </Badge>
-            <h2 className="mt-3 text-xl font-bold translate-x-20 -translate-y-6 md:translate-y-4 md:translate-x-40 text-white md:text-4xl">
+            <h2 className="mt-3 text-xl font-bold translate-x-25 -translate-y-6 md:translate-y-4 md:translate-x-40 text-white md:text-4xl">
               {title}{"  "}
               <span className="font-serif italic text-yellow-400">{highlight}</span>
             </h2>
@@ -56,7 +57,7 @@ export default function FeaturedMenu() {
             onBlur={hint.hide}
             onTouchStart={hint.show}
             onTouchEnd={hint.hide}
-            className="translate-y-60 -translate-x-38 md:-translate-x-22 md:-translate-y-12"
+            className="translate-y-60 -translate-x-40 md:-translate-x-22 md:-translate-y-12"
           >
             {buttonText}
           </Button>

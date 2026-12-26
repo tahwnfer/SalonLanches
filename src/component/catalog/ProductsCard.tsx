@@ -26,7 +26,7 @@ const whatsappLink = buildOrderLink({ items: [{ name: product.name }] });
 
   return (
     <article
-      className={`flex h-64 w-43 md:w-64 shrink-0 snap-start flex-col overflow-hidden rounded-2xl border ${styles.card}`}
+      className={`flex ${variant === "catalog" ? "h-96" : "h-64"} w-43 md:w-64 shrink-0 snap-start flex-col overflow-hidden rounded-2xl border ${styles.card}`}
     >
       <Image
         width={300}
