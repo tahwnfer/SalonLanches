@@ -109,7 +109,7 @@ export const products: Product[] = [
     name: "Frango Bacon",
     description: "Frango desfiado, bacon, presunto, mussarela, alface e tomate.",
     price: 24,
-    image: "/products/frangobacon.png",
+    image: "/products/frangoBacon.png",
     category: "lanches",
   },
   {
@@ -228,7 +228,7 @@ export const products: Product[] = [
     name: "Refrigerante 1L",
     description: "1 litro",
     price: 10,
-    image: "/products/refri1l.jpg",
+    image: "/products/refri1L.jpg",
     category: "bebidas",
   },
   {
@@ -236,7 +236,7 @@ export const products: Product[] = [
     name: "Coca-Cola 1L",
     description: "1 litro",
     price: 11,
-    image: "/products/refri1l.jpg",
+    image: "/products/refri1L.jpg",
     category: "bebidas",
   },
   {

@@ -42,7 +42,7 @@ export default function FullCatalog({ onClose }: FullCatalogProps) {
 
         <nav
           aria-label="Categorias do cardápio"
-          className="mb-8 flex items-center justify-center gap-3 sm:gap-6 md:translate-y-4"
+          className="mb-8 flex items-center justify-center gap-3 sm:gap-6 translate-y-5 md:translate-y-4"
         >
           {tabs.map((tab) => (
             <Button

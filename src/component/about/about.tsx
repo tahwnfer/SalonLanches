@@ -30,7 +30,7 @@ export default function About() {
               O que parecia ser apenas algo passageiro transformou-se em parte da minha história e, hoje, aos 28 anos, só tenho a agradecer a cada cliente que fez e continua fazendo parte dessa caminhada.
               A Shalon é feita de muito trabalho, fé e gratidão. Obrigada por fazer parte da nossa história! ❤️
             </p>
-          </div>
+          </div> 
         </div>
       </div>
     </section>

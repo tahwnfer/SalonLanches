@@ -8,12 +8,12 @@ export default function ContactSection() {
   return (
     <section
       id="contato"
-      className="relative md:h-50 h-70 w-full scroll-mt-20 overflow-hidden bg-gradient-to-br from-[#050b1a] via-[#02143a] to-[#050b1a] px-5 py-5 sm:px-8 md:translate-y-8 md:py-16 "
+      className="relative h-80 w-full scroll-mt-20 overflow-hidden bg-gradient-to-br from-[#050b1a] via-[#02143a] to-[#050b1a] px-5 py-5 sm:px-8 md:translate-y-10 md:py-12 md:items-center  "
     >
       <div className="pointer-events-none absolute -left-24 top-0 h-64 w-64 rounded-full bg-blue-500/30 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-64 w-64 rounded-full bg-blue-700/40 blur-3xl" />
 
-      <div className="relative mx-auto flex max-w-6xl flex-col items-center gap-10 text-center translate-y-5 md:flex-row md:justify-between md:text-lef md:translate-y-12">
+      <div className="relative mx-auto flex max-w-6xl flex-col items-center gap-10 text-center translate-y-10 md:flex-row md:justify-between md:text-lef md:translate-y-20">
         <div className="max-w-md md:translate-x-22">
           <h2 className="text-3xl font-extrabold italic md:whitespace-nowrap leading-tight text-white sm:text-4xl">
             Peça agora e <span className="text-yellow-400">sinta a diferença!</span>

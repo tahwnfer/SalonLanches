@@ -10,7 +10,7 @@ interface ProductCardProps {
 }
 
 export default function ProductCard({ product, variant = "featured" }: ProductCardProps) {
-const whatsappLink = buildOrderLink({ items: [{ name: product.name }] });
+  const whatsappLink = buildOrderLink({ items: [{ name: product.name }] });
   const styles = {
     featured: {
       card: "bg-[#0a1a3a]/80 border-blue-700",
@@ -23,25 +23,29 @@ const whatsappLink = buildOrderLink({ items: [{ name: product.name }] });
       button: "text-yellow-300 hover:text-yellow-400 text-black",
     },
   }[variant];
+  const cardSize =
+    variant === "catalog" ? "h-[21rem] w-full md:h-96" : "h-64 w-43 md:w-64";
+  const imageSize =
+    variant === "catalog" ? "h-36 sm:h-40 md:h-48" : "h-50";
 
   return (
     <article
-      className={`flex ${variant === "catalog" ? "h-96" : "h-64"} w-43 md:w-64 shrink-0 snap-start flex-col overflow-hidden rounded-2xl border ${styles.card}`}
+      className={`flex ${cardSize} shrink-0 snap-start flex-col overflow-hidden rounded-2xl border ${styles.card}`}
     >
       <Image
         width={300}
         height={100}
         src={product.image}
         alt={product.name}
-        className="h-50 w-full object-cover"
+        className={`${imageSize} w-full object-cover`}
         loading="lazy"
       />
 
-      <div className="flex flex-1 flex-col gap-1 p-4 justify-center items-center ">
+      <div className="flex flex-1 flex-col items-center justify-center gap-1 p-3 sm:p-4">
         <h3 className="text-base font-bold text-white text-center">{product.name}</h3>
-        <p className="line-clamp-3 text-sm text-gray-300 text-center">{product.description}</p>
+        <p className="line-clamp-3  text-gray-300 text-center">{product.description}</p>
 
-        <div className="mt-auto flex items-center md:justify-center gap-8 pt-3">
+        <div className="mt-auto flex items-center justify-center gap-3 pt-3 sm:gap-8 ">
           <span className={`text-sm font-bold text-center whitespace-normal uppercase ${styles.price}`}>
             {formatPrice(product.price)}
           </span>
