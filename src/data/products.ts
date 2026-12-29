@@ -16,7 +16,7 @@ export const products: Product[] = [
     name: "X-Milho",
     description: "Milho, presunto, mussarela, alface e tomate.",
     price: 14,
-    image: "/products/x-milho.png",
+    image: "/products/X-milho.png",
     category: "lanches",
   },
   {
@@ -57,7 +57,7 @@ export const products: Product[] = [
     name: "Dog Calabresa",
     description: "Salsicha, calabresa, milho, presunto e mussarela.",
     price: 20,
-    image: "/products/DogCalabresa.png",
+    image: "/products/dogCalabresa.png",
     category: "lanches",
   },
   {
@@ -125,7 +125,7 @@ export const products: Product[] = [
     name: "Frango Burgue",
     description: "Frango desfiado, hambúrguer, 2 presuntos e 2 mussarelas.",
     price: 27,
-    image: "/products/Frangoburger.png",
+    image: "/products/frangoBurger.png",
     category: "lanches",
   },
   {
@@ -133,7 +133,7 @@ export const products: Product[] = [
     name: "Big Burgue",
     description: "2 hambúrgueres, 2 presuntos e 2 mussarelas.",
     price: 28,
-    image: "/products/BigBurger.png",
+    image: "/products/bigBurger.png",
     category: "lanches",
     maisPedido: true,
   },
