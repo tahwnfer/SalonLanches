@@ -57,7 +57,7 @@ export const products: Product[] = [
     name: "Dog Calabresa",
     description: "Salsicha, calabresa, milho, presunto e mussarela.",
     price: 20,
-    image: "/products/DogCalabresa.png",
+    image: "/products/dogcalabresa.png",
     category: "lanches",
   },
   {
