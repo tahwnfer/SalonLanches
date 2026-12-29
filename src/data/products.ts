@@ -57,7 +57,7 @@ export const products: Product[] = [
     name: "Dog Calabresa",
     description: "Salsicha, calabresa, milho, presunto e mussarela.",
     price: 20,
-    image: "/products/dogcalabresa.png",
+    image: "/products/DOGcalabresa.png",
     category: "lanches",
   },
   {
@@ -133,7 +133,7 @@ export const products: Product[] = [
     name: "Big Burgue",
     description: "2 hambúrgueres, 2 presuntos e 2 mussarelas.",
     price: 28,
-    image: "/products/bigBurger.png",
+    image: "/products/bigburgue.png",
     category: "lanches",
     maisPedido: true,
   },
