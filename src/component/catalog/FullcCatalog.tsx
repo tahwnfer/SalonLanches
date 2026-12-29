@@ -24,7 +24,7 @@ export default function FullCatalog({ onClose }: FullCatalogProps) {
 
   return (
     <div id="FullCatalog" className="fixed inset-0 z-50 overflow-y-auto bg-[#0a1a3a]">
-      <div className="mx-auto w-full max-w-6xl translate-y-20 px-3 pb-24 pt-8 sm:px-4 lg:translate-x-30">
+      <div className="mx-auto w-full max-w-6xl translate-y-20 px-3 pb-24 pt-8 sm:px-4 lg:translate-x-40">
         <button
           type="button"
           onClick={onClose}
@@ -35,17 +35,17 @@ export default function FullCatalog({ onClose }: FullCatalogProps) {
         </button>
 
         <header className="mb-6 text-center">
-          <h2 className="text-4xl font-bold text-yellow-500 md:-translate-y-7 md:text-6xl lg:-translate-y-4">
+          <h2 className="text-4xl font-bold text-yellow-500 -translate-y-8 md:-translate-y-7 md:text-6xl lg:-translate-y-4 ">
             {catalogConfig.catalog.title}
           </h2>
-          <p className="mt-2 text-white md:-translate-y-6 lg:-translate-y-3">
+          <p className="mt-2 text-white -translate-y-7 md:-translate-y-6 lg:-translate-y-3">
             {catalogConfig.catalog.subtitle}
           </p>
         </header>
 
         <nav
           aria-label="Categorias do cardápio"
-          className="mb-8 flex translate-y-5 items-center justify-center gap-3 sm:gap-6 md:-translate-y-3 lg:-translate-y-1"
+          className="mb-8 flex -translate-y-3 items-center justify-center gap-3 sm:gap-6 md:-translate-y-3 lg:-translate-y-1"
         >
           {tabs.map((tab) => (
             <Button
@@ -60,7 +60,7 @@ export default function FullCatalog({ onClose }: FullCatalogProps) {
         </nav>
 
         <div className="mb-6 text-center">
-          <h3 className="text-3xl font-bold text-yellow-300 md:-translate-x-90 md:text-4xl lg:-translate-x-120">
+          <h3 className="  text-3xl font-bold text-yellow-300 md:-translate-x-90 md:text-4xl lg:-translate-x-120">
             {section.title}
           </h3>
           <p className="text-gray-300 md:-translate-y-7 lg:-translate-y-3">{section.description}</p>

@@ -184,7 +184,7 @@ export const products: Product[] = [
     name: "X-Dog Tudo",
     description: "Salsicha, ovo, bacon, calabresa, presunto, mussarela, alface e tomate.",
     price: 30,
-    image: "/products/dogtudo.jpeg",
+    image: "/products/dog tudo.jpeg",
     category: "lanches",
   },
   {
