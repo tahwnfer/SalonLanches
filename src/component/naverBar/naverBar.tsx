@@ -14,18 +14,18 @@ export default function Navbar({ menuOpen, setMenuOpen }: NavbarProps) {
   const closeMenu = () => setMenuOpen(false);
 
   return (
-    <div className="relative z-50 ml-auto justify-end ">
+    <div className="relative z-50 ml-auto">
       <nav aria-label="Menu principal" className="relative z-50 flex items-center">
-        <div className="hidden items-center gap-8 md:flex ">
+        <div className="hidden items-center justify-center gap-5 md:flex md:-translate-x-20">
           {NAV_LINKS.map((link) => (
             <NavLink key={link.name} href={link.href} label={link.name} icon={link.icon} />
           ))}
         </div>
 
         <button
+          type="button"
           onClick={() => setMenuOpen(!menuOpen)}
-          className="ml-auto flex items-center justify-center p-2 text-blue-400 transition hover:bg-blue-500/20 md:hidden
-           -translate-y-5"
+          className="ml-auto flex -translate-x-3 items-center justify-center p-2 text-blue-400 transition hover:bg-blue-500/20 md:hidden"
           aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
           aria-expanded={menuOpen}
           aria-controls="mobile-menu"
@@ -46,22 +46,18 @@ export default function Navbar({ menuOpen, setMenuOpen }: NavbarProps) {
       <aside
         id="mobile-menu"
         aria-hidden={!menuOpen}
-        className={`fixed right-0 top-0 z-40 h-dvh w-[75%] max-w-[320px]
-        border-l border-blue-500/30 bg-[#0b152d] p-6 pt-24
-        shadow-2xl shadow-blue-950/40
-        transition-transform duration-300 ease-in-out
-        md:hidden
-        ${menuOpen ? "translate-x-0" : "translate-x-full"}`}
+        className={`fixed right-0 top-0 z-40 h-dvh w-[75%] max-w-[320px] border-l border-blue-500/30 bg-[#0b152d] p-6 pt-24 shadow-2xl shadow-blue-950/40 transition-transform duration-300 ease-in-out md:hidden ${
+          menuOpen ? "translate-x-0" : "translate-x-full"
+        }`}
       >
-        <div className="mb-8 border-b border-blue-500/20 pb-5 items-center w-16 h-16 ">
+        <div className="mb-8 h-16 w-16 border-b border-blue-500/20 pb-5">
           <h2 className="text-xl text-white">
-            Shalon<span className="text-yellow-600 font-semibold">Lanches</span>
+            Shalon<span className="font-semibold text-yellow-600">Lanches</span>
           </h2>
-
-          <p className="mt-1 text-sm text-gray-400 whitespace-nowrap">{CONTACT.slogan}</p>
+          <p className="mt-1 whitespace-nowrap text-sm text-gray-400">{CONTACT.slogan}</p>
         </div>
 
-        <nav aria-label="Menu mobile" className="flex flex-col gap-8 translate-y-4 translate-x-5">
+        <nav aria-label="Menu mobile" className="flex translate-x-5 translate-y-4 flex-col gap-8">
           {NAV_LINKS.map((link) => (
             <NavLink
               key={link.name}
@@ -75,7 +71,7 @@ export default function Navbar({ menuOpen, setMenuOpen }: NavbarProps) {
           ))}
         </nav>
 
-        <div className="absolute bottom-8 left-6 right-6 rounded-xl text-center border border-blue-500/20 bg-blue-500/10 p-4">
+        <div className="absolute bottom-8 left-6 right-6 rounded-xl border border-blue-500/20 bg-blue-500/10 p-4 text-center">
           <p className="text-sm font-semibold text-white">Bateu a fome?</p>
           <p className="mt-1 text-xs text-gray-400">Confira nosso cardápio!</p>
         </div>

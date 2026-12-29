@@ -13,7 +13,7 @@ export default function SocialLinks() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={label}
-              className="flex h-11 w-11  gap-4 items-center justify-center rounded-full text-white/90 transition duration-300 hover:scale-110 hover:bg-blue-500/20 hover:text-white hover:shadow-[0_0_18px_rgba(59,130,246,0.6)]"
+              className="flex h-8 w-8 md:w-12 md:h-12  gap-4 items-center justify-center rounded-full text-white/90 transition duration-300 hover:scale-110 hover:bg-blue-500/20 hover:text-white hover:shadow-[0_0_18px_rgba(59,130,246,0.6)]"
             >
               <Icon className=" h-8 w-8 md:h-10 md:w-10" />
             </a>

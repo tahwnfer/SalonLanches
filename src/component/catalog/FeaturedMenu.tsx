@@ -35,16 +35,16 @@ export default function FeaturedMenu() {
     <div className="w-full">
       <section
         id="cardapio"
-        className="relative min-h-[34rem] w-full bg-[#050d24] px-4 py-12 sm:py-14 md:min-h-[35rem] md:py-16"
+        className="relative min-h-[34rem] w-full bg-[#050d24] px-4 py-12 sm:py-6 md:min-h-[50rem] md:py-12"
       >
-        <div className="mx-auto w-full max-w-6xl  md:translate-y-26 md:translate-x-33 ">
+        <div className="mx-auto w-full max-w-6xl md:translate-y-40 lg:translate-x-30">
           <header className="mb-6 flex flex-col items-center justify-between gap-5 text-center sm:mb-8 sm:flex-row sm:items-end sm:text-left">
             <div className="flex flex-col items-center sm:items-start">
-              <Badge className="flex h-6 w-40 flex-col rounded-full px-3 py-6 font-bold text-white translate-y-5 md:text-xs md:-translate-y-10 ">
-              {badge}
+              <Badge className="flex h-6 w-40 translate-y-5 flex-col items-center rounded-full px-3 py-6 font-bold text-white md:-translate-y-10 md:translate-x-10 md:text-xs lg:translate-x-0">
+                {badge}
               </Badge>
-              <h2 className="mt-3 text-xl font-bold text-white translate-y-6  md:text-4xl md:-translate-y-5">
-                {title}{"  "}
+              <h2 className="mt-3 translate-y-6 text-xl font-bold text-white md:-translate-y-5 md:translate-x-10 md:text-4xl lg:translate-x-0">
+                {title}{" "}
                 <span className="font-serif italic text-yellow-400">{highlight}</span>
               </h2>
             </div>
@@ -64,6 +64,7 @@ export default function FeaturedMenu() {
               {buttonText}
             </Button>
           </header>
+
           <div className="relative translate-y-14">
             <ScrollArrow direction="left" onClick={() => scrollList(-1)} visible={canScrollLeft} />
             <ScrollArrow direction="right" onClick={() => scrollList(1)} visible={canScrollRight} />
@@ -71,7 +72,7 @@ export default function FeaturedMenu() {
             <ul
               ref={listRef}
               onScroll={updateArrows}
-              className="-mx-4 flex snap-x snap-mandatory scroll-pl-4 items-stretch gap-3 overflow-x-auto overflow-y-hidden overscroll-x-contain px-4 py-4 touch-pan-x md:mx-0 md:scroll-pl-0 md:gap-4 md:px-0 "
+              className="-mx-4 flex snap-x snap-mandatory scroll-pl-4 items-stretch gap-3 overflow-x-auto overflow-y-hidden overscroll-x-contain px-4 py-4 touch-pan-x md:mx-0 md:scroll-pl-0 md:gap-4 md:px-0"
             >
               {featured.map((product) => (
                 <li
@@ -100,6 +101,7 @@ export default function FeaturedMenu() {
           </div>
         </div>
       </section>
+
       {isCatalogOpen && <FullCatalog onClose={() => setIsCatalogOpen(false)} />}
     </div>
   );

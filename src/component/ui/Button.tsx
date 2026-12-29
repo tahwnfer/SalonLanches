@@ -22,17 +22,17 @@ const pill =
 
 const VARIANTS = {
   whatsapp:
-    "flex w-40 h-12 whitespace-nowrap justify-center items-center gap-2 rounded-full bg-blue-800 text-sm font-medium shadow-lg shadow-blue-600/40 transition hover:bg-blue-600 transaition-transform duration-500 ease-in-out hover:scale-110",
+    "flex w-36 h-8 md:w-40 md:h-12 whitespace-nowrap justify-center items-center gap-2 rounded-full bg-blue-800 text-sm font-medium shadow-lg shadow-blue-600/40 transition hover:bg-blue-600 transaition-transform duration-500 ease-in-out hover:scale-110",
 
-  outline:  `${pill} border border-yellow-400 text-white hover:bg-yellow-400/10`,
+  outline:  `${pill} border border-yellow-400 text-white hover:bg-yellow-400/10 translate-y-3`,
 
-  solid: `${pill} bg-blue-900 shadow-lg shadow-blue-700/40 hover:bg-blue-700  `,
+  solid: `${pill} bg-blue-900 shadow-lg shadow-blue-700/40 hover:bg-blue-700 translate-y-3 `,
 
-  more: "group flex shrink-0 h-12 w-42 text-center justify-center items-center gap-2 rounded-full border border-yellow-400/60 px-4 py-2 text-sm font-bold text-yellow-400 transition hover:bg-yellow-400 hover:text-black translate-y-7 md:-translate-y-6",
+  more: "group flex shrink-0 h-12 w-42 text-center justify-center items-center gap-2 rounded-full border border-yellow-400/60 px-4 py-2 text-sm font-bold text-yellow-400 transition hover:bg-yellow-400 hover:text-black translate-y-7 md:-translate-y-6 md:-translate-x-10 lg:translate-x-0",
 
-  cart: "rounded-lg p-2 transition",
+  cart: "rounded-lg p-2 transition ",
 
-  card: "group flex md:w-full md:h-12 items-center justify-center gap-4 rounded-2xl border border-blue-400/40 bg-white/10 px-6 py-4 text-white shadow-[0_0_30px_rgba(59,130,246,0.35)] backdrop-blur transition duration-300 hover:scale-105 hover:bg-white/15 hover:shadow-[0_0_40px_rgba(59,130,246,0.7)] sm:w-auto sm:px-8",
+  card: "group flex md:w-full md:h-12 items-center justify-center gap-4 rounded-2xl border border-blue-400/40 bg-white/10 px-6 py-4 text-white shadow-[0_0_30px_rgba(59,130,246,0.35)] backdrop-blur transition duration-300 hover:scale-105 hover:bg-white/15 hover:shadow-[0_0_40px_rgba(59,130,246,0.7)] sm:w-auto sm:px-8 md:-translate-y-6 md:translate-x-2 lg:translate-y-0 lg:-translate-x-25",
 
   tab: "inline-flex h-10 min-w-28 items-center justify-center rounded-full border px-5 font-semibold transition",
 

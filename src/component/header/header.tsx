@@ -20,25 +20,25 @@ export default function Header() {
       <div className="pointer-events-none absolute right-0 top-1/3 h-[28rem] w-[28rem] rounded-full bg-blue-900/40 blur-3xl" />
 
       <header className="relative z-20 w-auto border-b border-blue-500/20 bg-[#050b1f]/80 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-center px-6 py-5 gap-8 ">
+        <div className="mx-auto flex max-w-7xl items-center justify-center gap-8 px-6 py-5 md:translate-x-16 md:max-lg:gap-4 md:max-lg:px-8 md:max-lg:py-4">
           <Image
             src={CONTACT.logo}
-            alt="logoShalon"
+            alt="Logo Shalon Lanches"
             width={100}
             height={100}
-            className=" flex  items-center justify-end-safe rounded-full object-cover -translate-x-2 md:-translate-x-16 translate-y-3 gap-4 py-4 px-6 ml-8 shadow-lg shadow-blue-600/40 transition hover:bg-blue-600 
-             "
+            className="ml-8 h-16 w-16 translate-x-2 translate-y-3 rounded-full object-cover px-6 py-4 shadow-lg shadow-blue-600/40 transition hover:bg-blue-600 md:h-full md:w-25 md:-translate-x-20"
           />
-          <h1 className=" hidden md:flex items-center justify-center text-white md:text-2xl whitespace-nowrap -translate-x-16 md: translate-y-2">
-            Shalon <span className="text-yellow-600 font-semibold">Lanches</span>
+
+          <h1 className="hidden -translate-x-16 items-center justify-center whitespace-nowrap text-white md:flex md:-translate-x-22 md:text-2xl">
+            Shalon <span className="font-semibold text-yellow-600">Lanches</span>
           </h1>
 
-          <div className="flex ">
+          <div className="flex">
             <Button
               href={WHATSAPP_URL}
               variant="whatsapp"
               icon="message"
-              className="-translate-x-2 md:-translate-x-6"
+              className="-translate-x-2 md:-translate-x-20"
             >
               Faça seu pedido
             </Button>
